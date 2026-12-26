@@ -1,0 +1,16 @@
+{
+  "project": "VectorArcade 1972",
+  "contest": "Hackster.io Junk Drawer Competition 2026 \u2014 Game & Fame",
+  "gpu_device": "AMD Radeon RX 6950 XT (gfx1030)",
+  "using_opencl": true,
+  "compute_units": 40,
+  "total_usb_hid_devices_detected": 34,
+  "physical_usb_mice_detected": 4,
+  "mouse_handles_assigned": {
+    "P1_rotary_paddle": "0x103b3",
+    "P2_rotary_paddle": "0x10052"
+  },
+  "crt_resolution": "640x480 P31 ZnS:Cu Vector Oscilloscope",
+  "avg_vector_beam_kernel_ms": 0.2446,
+  "max_theoretical_fps": 4088.5
+}
